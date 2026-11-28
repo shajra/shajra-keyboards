@@ -43,7 +43,7 @@
       flake = false;
     };
     arduino-tools-ctags = {
-      url = "file+https://downloads.arduino.cc/tools/ctags-5.8-arduino11-pm-x86_64-pc-linux-gnu.tar.bz2";
+      url = "file+https://downloads.arduino.cc/tools/ctags/ctags-5.8-arduino12-linux_amd64.tar.gz";
       flake = false;
     };
     arduino-tools-dfu-util = {

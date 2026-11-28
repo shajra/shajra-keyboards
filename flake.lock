@@ -111,13 +111,13 @@
     "arduino-tools-ctags": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-qe4l6mMql2ekvK2t9KgQm1qiQGl7uhuS7K67e1utpf0=",
+        "narHash": "sha256-CIxKvCfzsFbNLSNHnaV1hJAiGUsi8v4lk4pDphsnqh0=",
         "type": "file",
-        "url": "https://downloads.arduino.cc/tools/ctags-5.8-arduino11-pm-x86_64-pc-linux-gnu.tar.bz2"
+        "url": "https://downloads.arduino.cc/tools/ctags/ctags-5.8-arduino12-linux_amd64.tar.gz"
       },
       "original": {
         "type": "file",
-        "url": "https://downloads.arduino.cc/tools/ctags-5.8-arduino11-pm-x86_64-pc-linux-gnu.tar.bz2"
+        "url": "https://downloads.arduino.cc/tools/ctags/ctags-5.8-arduino12-linux_amd64.tar.gz"
       }
     },
     "arduino-tools-dfu-util": {

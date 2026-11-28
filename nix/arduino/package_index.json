@@ -302,6 +302,18 @@
       "tools": [
         {
           "name": "ctags",
+          "version": "5.8-arduino12",
+          "systems": [
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://downloads.arduino.cc/tools/ctags/ctags-5.8-arduino12-linux_amd64.tar.gz",
+              "archiveFileName": "ctags-5.8-arduino12-linux_amd64.tar.gz",
+              "checksum": "SHA-256:550f018ba5ee70664913f1b24b059d0bf87e189bf9ddaf4f937235a3a2208a6e"
+            }
+          ]
+        },
+        {
+          "name": "ctags",
           "version": "5.8-arduino11",
           "systems": [
             {
