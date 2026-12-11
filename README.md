@@ -166,7 +166,7 @@ This project provides four scripts:
 -   `flash-model100`
 -   `flash-moonlander`
 
-Calling these scripts without arguments will flash your respective keyboard with the "shajra" keymap. There is a "&#x2013;factory" switch to flash your keyboard back to a factory default keymap.
+Calling these scripts without arguments will flash your respective keyboard with the "shajra" keymap. There is a "&ndash;factory" switch to flash your keyboard back to a factory default keymap.
 
 If you enabled flakes in your Nix installation, you can run these scripts without installing them. Here's an invocation illustrating doing so with `flash-ergodoxez`:
 
@@ -178,10 +178,10 @@ nix run github:shajra/shajra-keyboards#flash-ergodoxez
     Flashing ZSA Technology Lab's Ergodox EZ (custom "shajra" keymap)
     =================================================================
     
-    FLASH SOURCE: /nix/store/ji3hyksranjaq11n6hnjw2qxxxk61ra4-qmk-builtin-shajra-src
-    FLASH BINARY: /nix/store/d7247k5rzv7y4yfkha7qsrmbisnx9xqw-ergodoxez-builtin-shajra.hex
+    FLASH SOURCE: /nix/store/vsd147gl8v2a3gw03vnc3c5xd4v8kpfr-qmk-builtin-shajra-src
+    FLASH BINARY: /nix/store/kxi0vgx9vrkhqa059s7kil26c6rch1bz-ergodoxez-builtin-shajra.hex
     
-    ⠋ Press the reset button of your keyboard
+    | Press the reset button of your keyboard.
 
 The same works for the other three flashing scripts. Just replace "flash-ergodoxez" in the invocation above with the script of your choice.
 
@@ -240,30 +240,30 @@ If you want to check that everything builds before flashing your keyboard, you c
 tree $(nix build --no-link --print-out-paths) 2>/dev/null
 ```
 
-    /nix/store/jgj8w6k38m0pprznkxv2lanlx7r67adh-shajra-keyboards-checks
-    ├── build-ergodoxez-builtin-shajra-flash -> /nix/store/vk4fx3vygnns185yvd0wn3jjmgxi857g-ergodoxez-builtin-shajra-flash-env
-    ├── build-ergodoxez-builtin-shajra-hex -> /nix/store/d7247k5rzv7y4yfkha7qsrmbisnx9xqw-ergodoxez-builtin-shajra.hex
-    ├── build-ergodoxez-factory-flash -> /nix/store/szr2m07acsgbkipz588nwlh3bgfx93yq-ergodoxez-factory-flash-env
-    ├── build-ergodoxez-factory-hex -> /nix/store/hi1cirvwd1a4wafm68jq1nbhpq9f11mk-ergodoxez-factory.hex
-    ├── build-model01-builtin-shajra-flash -> /nix/store/i166kbk1mfbd22qv67lv2a5lr7j9hsfa-model01-builtin-shajra-flash-env
-    ├── build-model01-builtin-shajra-hex -> /nix/store/cpa6dzbwcpq7xxlhgyhmxdiqwl19gmr0-model01-builtin-shajra-hex
-    ├── build-model01-factory-flash -> /nix/store/lzxsl9ywvc5dpbhlhiy7nx93a5l8b6fv-model01-factory-flash-env
-    ├── build-model01-factory-hex -> /nix/store/vyi3anfyzdygdac0p8z5rc8aq5m95apg-model01-factory-hex
-    ├── build-model100-builtin-shajra-flash -> /nix/store/58asp49paxgqcr5iy3njnkjf2kxsx5xh-model100-builtin-shajra-flash-env
-    ├── build-model100-builtin-shajra-hex -> /nix/store/4zi7xdxxyka3fis2bxms5iz93z7cqfrr-model100-builtin-shajra-hex
-    ├── build-model100-factory-flash -> /nix/store/1cw1rwqaf0ajhchc6naj261rffb6kc6k-model100-factory-flash-env
-    ├── build-model100-factory-hex -> /nix/store/jbrdvggavhpba2n2wzn2bm2pa0kh5qdd-model100-factory-hex
-    ├── build-moonlander-builtin-shajra-flash -> /nix/store/3rvdxnjr861dp0dj7rynyc8qc3yzpw9h-moonlander-builtin-shajra-flash-env
-    ├── build-moonlander-builtin-shajra-hex -> /nix/store/1ph40sh0nrsglsnh9hrq7fs7kd09zvb7-moonlander-builtin-shajra.bin
-    ├── build-moonlander-factory-flash -> /nix/store/8lx65a428id8dbv0cmylxr3dn03arkpw-moonlander-factory-flash-env
-    ├── build-moonlander-factory-hex -> /nix/store/cb3cf3lmw34qn2psfaz5xq3mx3qqapw9-moonlander-factory.bin
-    ├── flash-ergodoxez -> /nix/store/75fwiwlhdhyiwg5gilcd39ypdngkjxcp-flash-ergodoxez-env
-    ├── flash-model01 -> /nix/store/16kpz74y74p84b4k95qa96djblascn0l-flash-model01-env
-    ├── flash-model100 -> /nix/store/0aba0x73jdx5bj4azp983g0szlfly2bk-flash-model100-env
-    ├── flash-moonlander -> /nix/store/6i2np64lvl8vdnzk952klhwa57rcc44q-flash-moonlander-env
-    ├── licenses -> /nix/store/30s125ykbjwmrj7jz3yirkcngsgsn6cc-shajra-keyboards-licenses-env
-    ├── support-arduino-upgrade -> /nix/store/rgagx3fr3ws2q029yassxp03sx9x8a6y-arduino-upgrade-env
-    └── support-kaleidoscope-deps -> /nix/store/b5mnwp8jfccjy2w0nwp6k6p9vcxhr30c-kaleidoscope-deps-env
+    /nix/store/9gqzkq2wlw8n8zg865k0qpnl58x1249j-shajra-keyboards-checks
+    ├── build-ergodoxez-builtin-shajra-flash -> /nix/store/lxi9mjs1121h9r9y5y3i7fhx2xkasvm1-ergodoxez-builtin-shajra-flash-env
+    ├── build-ergodoxez-builtin-shajra-hex -> /nix/store/kxi0vgx9vrkhqa059s7kil26c6rch1bz-ergodoxez-builtin-shajra.hex
+    ├── build-ergodoxez-factory-flash -> /nix/store/xxzc7xgzpcs8s5ikmka1kv5i88v1wmy3-ergodoxez-factory-flash-env
+    ├── build-ergodoxez-factory-hex -> /nix/store/0baxrjqya413lr6shs4c7fy76083k1nc-ergodoxez-factory.hex
+    ├── build-model01-builtin-shajra-flash -> /nix/store/mmfr0yghzigxj81rw4d7w34c40c5cm43-model01-builtin-shajra-flash-env
+    ├── build-model01-builtin-shajra-hex -> /nix/store/arh0g4i4b5a0d6l9v5m4amkfd6ql698w-model01-builtin-shajra-hex
+    ├── build-model01-factory-flash -> /nix/store/j507h5180aa6p1a31sqlarymd0xzhk5f-model01-factory-flash-env
+    ├── build-model01-factory-hex -> /nix/store/17l2k2wq54jk074ai69cb2k5sncy1kxf-model01-factory-hex
+    ├── build-model100-builtin-shajra-flash -> /nix/store/a90x53716if1lyrpzq4dzs4ydxgbshs6-model100-builtin-shajra-flash-env
+    ├── build-model100-builtin-shajra-hex -> /nix/store/y1brymfwncjl3wlrnb7pcp5h94rl4h9a-model100-builtin-shajra-hex
+    ├── build-model100-factory-flash -> /nix/store/p7f6951mxg4ha8350f27qh4p2rryxwq7-model100-factory-flash-env
+    ├── build-model100-factory-hex -> /nix/store/im6wf2nnsy3bk7qpwbq0p14a8fwcw8gs-model100-factory-hex
+    ├── build-moonlander-builtin-shajra-flash -> /nix/store/iy6482m8ybnxrhsp0d82zgfw2l40a19x-moonlander-builtin-shajra-flash-env
+    ├── build-moonlander-builtin-shajra-hex -> /nix/store/h03ppyg0mwy5lh6bb914w6b9hq961gz0-moonlander-builtin-shajra.bin
+    ├── build-moonlander-factory-flash -> /nix/store/gf88g0wnwhr2dqxphy0pfhnxgxxc0xfc-moonlander-factory-flash-env
+    ├── build-moonlander-factory-hex -> /nix/store/p3fr9i4q0lsrl5crk9d7hv4mz87vq9v0-moonlander-factory.bin
+    ├── flash-ergodoxez -> /nix/store/1ndglq7c89mm239cjmk2vhrr1mf3wxrp-flash-ergodoxez-env
+    ├── flash-model01 -> /nix/store/h03ldvj7k86zc175532zsmzl48dn8d28-flash-model01-env
+    ├── flash-model100 -> /nix/store/xywqq2xz5xig11h7bj72s7gxs9bzbfn9-flash-model100-env
+    ├── flash-moonlander -> /nix/store/nzrgw1mk567sf2dn85941cqmv7kd7hgm-flash-moonlander-env
+    ├── licenses -> /nix/store/hqgz8g269s5fr77c97br0ji2kas3hpwb-shajra-keyboards-licenses-env
+    ├── support-arduino-upgrade -> /nix/store/nrj6idr49985mdj357rlx10553lk7a76-arduino-upgrade-env
+    └── support-kaleidoscope-deps -> /nix/store/cck94w6wc6316n4fcyc97rk98zk9wqyl-kaleidoscope-deps-env
     
     20 directories, 4 files
 
